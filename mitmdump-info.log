@@ -1,0 +1,385 @@
+2025-11-13 10:38:24,921 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 10:38:24,921 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 10:38:24,922 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 10:38:24,923 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 10:38:24,923 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 10:38:24,931 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 10:38:24,931 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 10:38:24,943 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 10:38:57,027 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 10:38:57,053 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 10:38:57,055 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 10:38:57,056 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 10:38:57,056 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 10:38:57,062 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 10:38:57,063 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 10:38:57,064 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 10:40:08,005 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 10:40:08,032 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 10:40:08,032 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 10:40:08,033 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 10:40:08,033 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 10:40:08,040 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 10:40:08,041 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 10:40:08,041 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 10:42:15,016 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 10:42:15,016 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 10:42:15,017 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 10:42:15,018 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 10:42:15,018 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 10:42:15,026 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 10:42:15,026 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 10:42:15,027 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 10:42:25,524 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:25,526 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:25,528 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:26,934 - mitmproxy.proxy.server - INFO - error establishing server connection: [Errno 11002] getaddrinfo failed
+2025-11-13 10:42:26,942 - mitmproxy.proxy.server - INFO - error establishing server connection: [Errno 11002] getaddrinfo failed
+2025-11-13 10:42:26,943 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:26,944 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:27,971 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:27,972 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:27,974 - mitmproxy.proxy.server - INFO - error establishing server connection: [Errno 11002] getaddrinfo failed
+2025-11-13 10:42:27,974 - mitmproxy.proxy.server - INFO - error establishing server connection: [Errno 11002] getaddrinfo failed
+2025-11-13 10:42:27,975 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:27,976 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:29,864 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:29,920 - mitmproxy.proxy.server - INFO - server connect www.bing.com:443 (202.89.233.101:443)
+2025-11-13 10:42:30,024 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:30,080 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:35,821 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:35,865 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.167:443)
+2025-11-13 10:42:35,912 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:35,959 - mitmproxy.proxy.server - INFO - server connect api-sg-central.trae.ai:443 (23.49.104.54:443)
+2025-11-13 10:42:36,063 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:36,086 - mitmproxy.proxy.server - INFO - server connect api5-normal-alisg.mchost.guru:443 (112.48.186.43:443)
+2025-11-13 10:42:37,055 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:37,106 - mitmproxy.proxy.server - INFO - server connect maliva-mcs.byteoversea.com:443 (23.49.104.179:443)
+2025-11-13 10:42:37,784 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:37,841 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.167:443)
+2025-11-13 10:42:38,737 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:38,754 - mitmproxy.proxy.server - INFO - server connect ts1.tc.mm.bing.net:443 (183.253.56.58:443)
+2025-11-13 10:42:40,684 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,689 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,690 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,694 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,730 - mitmproxy.proxy.server - INFO - server connect c.msn.cn:443 (13.107.246.74:443)
+2025-11-13 10:42:40,757 - mitmproxy.proxy.server - INFO - server connect srtb.msn.cn:443 (202.89.233.96:443)
+2025-11-13 10:42:40,784 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,800 - mitmproxy.proxy.server - INFO - server connect assets.msn.cn:443 (183.253.56.121:443)
+2025-11-13 10:42:40,826 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,835 - mitmproxy.proxy.server - INFO - server connect assets.msn.cn:443 (183.253.56.121:443)
+2025-11-13 10:42:40,889 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,920 - mitmproxy.proxy.server - INFO - server connect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:40,931 - mitmproxy.proxy.server - INFO - server connect sb.scorecardresearch.com:443 (52.85.193.9:443)
+2025-11-13 10:42:40,978 - mitmproxy.proxy.server - INFO - server connect c.bing.com:443 (150.171.27.10:443)
+2025-11-13 10:42:40,992 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,993 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:40,995 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,142 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,221 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:41,222 - mitmproxy.proxy.server - INFO - server disconnect mon-va.byteoversea.com:443 (23.49.104.167:443)
+2025-11-13 10:42:41,242 - mitmproxy.proxy.server - INFO - server connect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,243 - mitmproxy.proxy.server - INFO - server connect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,247 - mitmproxy.proxy.server - INFO - server connect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,299 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,342 - mitmproxy.proxy.server - INFO - server connect cn.bing.com:443 (202.89.233.100:443)
+2025-11-13 10:42:41,387 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,397 - mitmproxy.proxy.server - INFO - server connect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,406 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:41,406 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:41,407 - mitmproxy.proxy.server - INFO - server disconnect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,408 - mitmproxy.proxy.server - INFO - error establishing server connection: client disconnected
+2025-11-13 10:42:41,454 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,460 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,466 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,467 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,468 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:41,478 - mitmproxy.proxy.server - INFO - server connect p3.ssl.qhimgs0.com:443 (112.49.45.18:443)
+2025-11-13 10:42:41,502 - mitmproxy.proxy.server - INFO - server connect www.bing.com:443 (202.89.233.101:443)
+2025-11-13 10:42:41,513 - mitmproxy.proxy.server - INFO - server connect stat.lianmeng.360.cn:443 (101.91.111.79:443)
+2025-11-13 10:42:41,518 - mitmproxy.proxy.server - INFO - server connect max-r.mediav.com:443 (221.181.72.187:443)
+2025-11-13 10:42:41,519 - mitmproxy.proxy.server - INFO - server connect sfstat.lianmeng.360.cn:443 (101.91.111.66:443)
+2025-11-13 10:42:41,857 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:41,858 - mitmproxy.proxy.server - INFO - server disconnect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,859 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:41,859 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:41,861 - mitmproxy.proxy.server - INFO - server disconnect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:41,861 - mitmproxy.proxy.server - INFO - server disconnect browser.events.data.msn.cn:443 (13.69.239.74:443)
+2025-11-13 10:42:45,776 - mitmproxy.proxy.server - INFO - server disconnect stat.lianmeng.360.cn:443 (101.91.111.79:443)
+2025-11-13 10:42:45,834 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:45,883 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.167:443)
+2025-11-13 10:42:46,026 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:46,031 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:46,132 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:46,139 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:46,151 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:46,244 - mitmproxy.proxy.server - INFO - server connect ts1.tc.mm.bing.net:443 (183.253.56.58:443)
+2025-11-13 10:42:46,245 - mitmproxy.proxy.server - INFO - server connect ts4.tc.mm.bing.net:443 (183.253.56.58:443)
+2025-11-13 10:42:46,250 - mitmproxy.proxy.server - INFO - server connect ts3.tc.mm.bing.net:443 (183.253.56.58:443)
+2025-11-13 10:42:46,279 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:42:46,297 - mitmproxy.proxy.server - INFO - server connect th.bing.com:443 (202.89.233.100:443)
+2025-11-13 10:42:46,298 - mitmproxy.proxy.server - INFO - server connect th.bing.com:443 (202.89.233.100:443)
+2025-11-13 10:42:46,574 - mitmproxy.proxy.server - INFO - server connect storage.live.com:443 (20.135.4.169:443)
+2025-11-13 10:42:46,630 - mitmproxy.proxy.server - INFO - server disconnect sfstat.lianmeng.360.cn:443 (101.91.111.66:443)
+2025-11-13 10:42:56,236 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:42:56,236 - mitmproxy.proxy.server - INFO - server disconnect mon-va.byteoversea.com:443 (23.49.104.167:443)
+2025-11-13 10:43:01,648 - mitmproxy.proxy.server - INFO - server disconnect max-r.mediav.com:443 (221.181.72.187:443)
+2025-11-13 10:43:05,833 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:05,883 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.168:443)
+2025-11-13 10:43:11,265 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:43:11,265 - mitmproxy.proxy.server - INFO - server disconnect mon-va.byteoversea.com:443 (23.49.104.168:443)
+2025-11-13 10:43:17,274 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:17,321 - mitmproxy.proxy.server - INFO - server connect pc-mon-sg.byteintlapi.com:443 (23.202.34.144:443)
+2025-11-13 10:43:17,386 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:21,823 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 10:43:21,834 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 10:43:21,835 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 10:43:21,836 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 10:43:21,836 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 10:43:21,843 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 10:43:21,843 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 10:43:21,844 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 10:43:21,910 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:21,911 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:21,960 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,125 - mitmproxy.proxy.server - INFO - server connect maliva-mcs.byteoversea.com:443 (23.49.104.177:443)
+2025-11-13 10:43:22,125 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.168:443)
+2025-11-13 10:43:22,162 - mitmproxy.proxy.server - INFO - server connect ntp.msn.com:443 (23.49.104.185:443)
+2025-11-13 10:43:22,172 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,172 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,187 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,215 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.168:443)
+2025-11-13 10:43:22,224 - mitmproxy.proxy.server - INFO - server connect maliva-mcs.byteoversea.com:443 (23.49.104.177:443)
+2025-11-13 10:43:22,247 - mitmproxy.proxy.server - INFO - server connect ntp.msn.com:443 (23.49.104.185:443)
+2025-11-13 10:43:22,319 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,333 - mitmproxy.proxy.server - INFO - server connect ntp.msn.cn:443 (183.253.56.121:443)
+2025-11-13 10:43:22,562 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,564 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,565 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,567 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,568 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,571 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,573 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:22,581 - mitmproxy.proxy.server - INFO - server connect assets.msn.cn:443 (183.253.56.121:443)
+2025-11-13 10:43:22,584 - mitmproxy.proxy.server - INFO - server connect assets.msn.cn:443 (183.253.56.121:443)
+2025-11-13 10:43:22,615 - mitmproxy.proxy.server - INFO - server connect img-s-msn-com.akamaized.net:443 (23.204.80.242:443)
+2025-11-13 10:43:22,617 - mitmproxy.proxy.server - INFO - server connect api.msn.cn:443 (202.89.233.96:443)
+2025-11-13 10:43:22,619 - mitmproxy.proxy.server - INFO - server connect th.bing.com:443 (202.89.233.101:443)
+2025-11-13 10:43:22,636 - mitmproxy.proxy.server - INFO - server connect c.msn.cn:443 (13.107.226.39:443)
+2025-11-13 10:43:22,767 - mitmproxy.proxy.server - INFO - server connect sb.scorecardresearch.com:443 (18.155.192.33:443)
+2025-11-13 10:43:23,673 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:23,718 - mitmproxy.proxy.server - INFO - server connect srtb.msn.cn:443 (202.89.233.96:443)
+2025-11-13 10:43:23,726 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:23,742 - mitmproxy.proxy.server - INFO - server connect ts2.tc.mm.bing.net:443 (183.253.58.91:443)
+2025-11-13 10:43:23,965 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,094 - mitmproxy.proxy.server - INFO - server connect pc-mon-sg.byteintlapi.com:443 (23.202.34.144:443)
+2025-11-13 10:43:24,198 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,374 - mitmproxy.proxy.server - INFO - server connect api-sg-central.trae.ai:443 (23.49.104.54:443)
+2025-11-13 10:43:24,407 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,408 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,425 - mitmproxy.proxy.server - INFO - server connect api5-normal-useast1a.mchost.guru:443 (112.48.186.50:443)
+2025-11-13 10:43:24,427 - mitmproxy.proxy.server - INFO - server connect api5-normal-alisg.mchost.guru:443 (112.48.186.43:443)
+2025-11-13 10:43:24,531 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,532 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,544 - mitmproxy.proxy.server - INFO - server connect api5-normal-useast1a.mchost.guru:443 (112.48.186.50:443)
+2025-11-13 10:43:24,545 - mitmproxy.proxy.server - INFO - server connect api5-normal-alisg.mchost.guru:443 (112.48.186.43:443)
+2025-11-13 10:43:24,810 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,828 - mitmproxy.proxy.server - INFO - server connect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:24,865 - mitmproxy.proxy.server - INFO - 183.253.56.58:443: HTTP/2 protocol error: Received header value surrounded by whitespace b' {"group":"network-errors","max_age":604800,"endpoints":[{"url":"https://deff.nelreports.net/api/report?cat=msn"}]}'
+2025-11-13 10:43:24,867 - mitmproxy.proxy.server - INFO - server disconnect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:24,918 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,932 - mitmproxy.proxy.server - INFO - server connect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:24,956 - mitmproxy.proxy.server - INFO - 183.253.56.58:443: HTTP/2 protocol error: Received header value surrounded by whitespace b' {"group":"network-errors","max_age":604800,"endpoints":[{"url":"https://deff.nelreports.net/api/report?cat=msn"}]}'
+2025-11-13 10:43:24,957 - mitmproxy.proxy.server - INFO - server disconnect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:24,963 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,968 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:24,975 - mitmproxy.proxy.server - INFO - server connect www.bing.com:443 (202.89.233.101:443)
+2025-11-13 10:43:24,979 - mitmproxy.proxy.server - INFO - server connect ts3.tc.mm.bing.net:443 (183.253.58.91:443)
+2025-11-13 10:43:24,980 - mitmproxy.proxy.server - INFO - server connect ts3.tc.mm.bing.net:443 (183.253.58.91:443)
+2025-11-13 10:43:25,001 - mitmproxy.proxy.server - INFO - Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ts3.tc.mm.bing.net, this may indicate that the client does not trust the proxy's certificate.
+2025-11-13 10:43:25,004 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:43:25,005 - mitmproxy.proxy.server - INFO - server disconnect ts3.tc.mm.bing.net:443 (183.253.58.91:443)
+2025-11-13 10:43:25,150 - mitmproxy.proxy.server - INFO - server connect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:25,181 - mitmproxy.proxy.server - INFO - 183.253.56.58:443: HTTP/2 protocol error: Received header value surrounded by whitespace b' {"group":"network-errors","max_age":604800,"endpoints":[{"url":"https://deff.nelreports.net/api/report?cat=msn"}]}'
+2025-11-13 10:43:25,183 - mitmproxy.proxy.server - INFO - server disconnect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:25,795 - mitmproxy.proxy.server - INFO - server connect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:25,828 - mitmproxy.proxy.server - INFO - 183.253.56.58:443: HTTP/2 protocol error: Received header value surrounded by whitespace b' {"group":"network-errors","max_age":604800,"endpoints":[{"url":"https://deff.nelreports.net/api/report?cat=msn"}]}'
+2025-11-13 10:43:25,829 - mitmproxy.proxy.server - INFO - server disconnect img-s.msn.cn:443 (183.253.56.58:443)
+2025-11-13 10:43:27,702 - mitmproxy.proxy.server - WARNING - Server TLS handshake failed. connection closed
+2025-11-13 10:43:27,703 - mitmproxy.proxy.server - INFO - Unable to establish TLS connection with server (connection closed). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+2025-11-13 10:43:27,704 - mitmproxy.proxy.server - INFO - server disconnect c.msn.cn:443 (13.107.226.39:443)
+2025-11-13 10:43:32,176 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:32,185 - mitmproxy.proxy.server - INFO - server connect api5-normal-alisg.mchost.guru:443 (112.48.186.43:443)
+2025-11-13 10:43:32,297 - mitmproxy.proxy.server - INFO - server disconnect mon-va.byteoversea.com:443 (23.49.104.168:443)
+2025-11-13 10:43:32,325 - mitmproxy.proxy.server - INFO - server disconnect maliva-mcs.byteoversea.com:443 (23.49.104.177:443)
+2025-11-13 10:43:32,365 - mitmproxy.proxy.server - INFO - server disconnect ntp.msn.com:443 (23.49.104.185:443)
+2025-11-13 10:43:32,684 - mitmproxy.proxy.server - INFO - server disconnect img-s-msn-com.akamaized.net:443 (23.204.80.242:443)
+2025-11-13 10:43:42,527 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:43,593 - mitmproxy.proxy.server - INFO - server connect api.trae.ai:443 (23.49.104.58:443)
+2025-11-13 10:43:45,826 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:45,865 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.175:443)
+2025-11-13 10:43:51,316 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:43:51,317 - mitmproxy.proxy.server - INFO - server disconnect mon-va.byteoversea.com:443 (23.49.104.175:443)
+2025-11-13 10:43:55,828 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 10:43:55,903 - mitmproxy.proxy.server - INFO - server connect mon-va.byteoversea.com:443 (23.49.104.175:443)
+2025-11-13 10:44:01,344 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 10:44:01,345 - mitmproxy.proxy.server - INFO - server disconnect mon-va.byteoversea.com:443 (23.49.104.175:443)
+2025-11-13 11:24:06,044 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 11:24:06,071 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 11:24:06,072 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 11:24:06,073 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 11:24:06,073 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 11:24:06,081 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 11:24:06,081 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 11:24:06,082 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 11:27:06,279 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 11:27:06,290 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 11:27:06,291 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 11:27:06,292 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 11:27:06,292 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 11:27:06,299 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 11:27:06,300 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 11:27:06,300 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 11:28:28,113 - mitmproxy.proxy.server - INFO - client connect
+2025-11-13 11:28:28,366 - mitmproxy.proxy.server - INFO - server connect y.clarity.ms:443 (172.171.87.38:443)
+2025-11-13 11:28:28,821 - mitmproxy.proxy.server - WARNING - Client TLS handshake failed. The client does not trust the proxy's certificate for y.clarity.ms (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+2025-11-13 11:28:28,822 - mitmproxy.proxy.server - INFO - client disconnect
+2025-11-13 11:28:28,822 - mitmproxy.proxy.server - INFO - server disconnect y.clarity.ms:443 (172.171.87.38:443)
+2025-11-13 14:19:27,138 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:19:27,139 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:19:27,141 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:19:27,141 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:19:27,141 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:19:27,148 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:19:27,148 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:19:27,149 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:21:19,065 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:21:19,092 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:21:19,093 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:21:19,094 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:21:19,094 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:21:19,101 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:21:19,101 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:21:19,102 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:23:29,825 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:23:29,851 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:23:29,853 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:23:29,853 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:23:29,853 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:23:29,860 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:23:29,860 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:23:29,861 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:24:28,947 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:24:28,974 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:24:28,975 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:24:28,976 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:24:28,976 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:24:28,983 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:24:28,983 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:24:28,984 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:25:52,353 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:25:52,380 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:25:52,381 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:25:52,382 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:25:52,382 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:25:52,389 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:25:52,389 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:25:52,390 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:26:06,989 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:26:07,000 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:26:07,001 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:26:07,002 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:26:07,002 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:26:07,009 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:26:07,009 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:26:07,010 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:27:21,292 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:27:21,302 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:27:21,303 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:27:21,304 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:27:21,305 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:27:21,311 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:27:21,311 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:27:21,313 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:28:34,093 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:28:34,120 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:28:34,121 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:28:34,122 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:28:34,122 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:28:34,129 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:28:34,130 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:28:34,130 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:31:06,071 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:31:06,098 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:31:06,099 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:31:06,100 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:31:06,100 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:31:06,107 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:31:06,107 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:31:06,108 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:32:01,309 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:32:01,310 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:32:01,311 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:32:01,312 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:32:01,312 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:32:01,319 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:32:01,319 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:32:01,320 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:33:28,319 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:33:28,346 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:33:28,347 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:33:28,348 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:33:28,348 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:33:28,355 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:33:28,355 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:33:28,356 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:34:33,575 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:34:33,602 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:34:33,604 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:34:33,605 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:34:33,605 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:34:33,612 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:34:33,612 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:34:33,613 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:34:56,317 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:34:56,328 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:34:56,329 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:34:56,330 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:34:56,330 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:34:56,337 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:34:56,337 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:34:56,338 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:35:34,099 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:35:34,126 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:35:34,127 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:35:34,128 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:35:34,128 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:35:34,138 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:35:34,138 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:35:34,139 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-13 14:36:06,437 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-13 14:36:06,464 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-13 14:36:06,465 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-13 14:36:06,466 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-13 14:36:06,466 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-13 14:36:06,473 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-13 14:36:06,473 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-13 14:36:06,474 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
+2025-11-14 12:48:30,966 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-14 12:48:30,968 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-14 12:48:30,969 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-14 12:48:30,970 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-14 12:48:30,970 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-14 12:48:30,979 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-14 12:48:30,979 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-14 12:48:30,980 - mitmproxy.addons.proxyserver - ERROR - [Errno 10048] HTTP(S) proxy failed to listen on 127.0.0.1:18081 with [Errno 10048] error while attempting to bind on address ('127.0.0.1', 18081): [winerror 10048] 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+Try specifying a different port by using `--mode regular@18083`.
+2025-11-14 12:49:00,577 - mitproxy_run - INFO - 使用asyncio.run启动mitmproxy...
+2025-11-14 12:49:00,588 - mitproxy_run - INFO - 日志将保存到 mitmdump-info.log 文件
+2025-11-14 12:49:00,589 - mitproxy_run - INFO - 正在启动mitmproxy...
+2025-11-14 12:49:00,590 - mitproxy_run - INFO - 配置: 监听地址 127.0.0.1:18081
+2025-11-14 12:49:00,590 - mitproxy_run - INFO - 证书目录: D:\kaifa\2025\112\xicha\mitmproxy-certs
+2025-11-14 12:49:00,597 - mitproxy_run - INFO - 已添加ReplaceFileAddon插件
+2025-11-14 12:49:00,598 - mitproxy_run - INFO - 开始运行mitmproxy...
+2025-11-14 12:49:00,599 - mitmproxy.proxy.mode_servers - INFO - HTTP(S) proxy listening at 127.0.0.1:18081.
